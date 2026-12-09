@@ -1,5 +1,3 @@
-# Draechen — Run Progression
-
 **Status:** Design draft / future work. Numerical examples are provisional; implementation details are not finalized.
 
 ## 1. Design goals
