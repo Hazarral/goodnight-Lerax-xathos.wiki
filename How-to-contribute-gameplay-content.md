@@ -241,6 +241,10 @@ Bleed damages the Physical shield and interferes with healing. This effect is ca
 
 Its healing reduction is:
 
+`(0.2 × Mastery)%`
+
+Its damage based on healing is:
+
 `(0.5 × Mastery)%`
 
 Healing cannot become negative, so it at most makes the healing 0. However, the % healing reduction is uncapped for its Rupture damage calculation. For example, 120% healing reduction makes the healing 0, but the damage is 120% healing + flat amount.
