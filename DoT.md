@@ -1,5 +1,3 @@
-# Damage over Time (DoT) — Technical Reference
-
 This document describes the combat rules relevant to implementing and maintaining DoT. Coefficients are balance parameters, not engine invariants. The latest confirmed design takes precedence over older design documents.
 ## 1. Instance model and numerical rules
 
