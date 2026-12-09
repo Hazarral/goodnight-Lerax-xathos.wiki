@@ -22,6 +22,7 @@
 | Elite and boss rewards | During the run                         | Rare true multiplicative bonuses, or just massive stat boosts |
 | Devour action          | During combat                          | Healing and additional permanent growth                       |
 | Recruit quests         | During the run                         | Unique character-specific rewards                             |
+
 This means the Draechen's progression is fundamentally different from the recruits' progression
 ## 3. Starting configuration
 
